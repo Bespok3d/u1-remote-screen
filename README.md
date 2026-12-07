@@ -29,11 +29,11 @@ printer-side adapter realizes it.
 
 ## Build locally
 
-Needs Node.js 20+. Builds run through the shared `Bespok3d/b3-builder` tool:
+Needs Node.js 20+. Builds run through the shared `@bespok3d/builder` tool:
 
 ```sh
-npm install github:Bespok3d/b3-builder
-npx b3-builder build --source ./remote-screen --atom-repo Bespok3d/u1-remote-screen
+npm install -g @bespok3d/builder
+b3-builder build --source ./remote-screen --atom-repo Bespok3d/u1-remote-screen
 # -> dist/remote-screen-<ver>.b3 + dist/remote-screen.atom.json
 ```
 
